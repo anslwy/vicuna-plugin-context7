@@ -1,0 +1,16 @@
+{
+  "id": "context7",
+  "name": "Context7",
+  "version": "0.1.0",
+  "description": "Up-to-date documentation and code examples for libraries and frameworks via the hosted Context7 MCP server.",
+  "icon": "context7.svg",
+  "mcpServers": [
+    {
+      "id": "docs",
+      "label": "Context7",
+      "description": "Fetch current documentation and code examples for libraries and frameworks",
+      "type": "http",
+      "url": "https://mcp.context7.com/mcp"
+    }
+  ]
+}
